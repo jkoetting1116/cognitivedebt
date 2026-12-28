@@ -13,8 +13,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" />
-  <link rel="stylesheet" href="/styles.css?v=20261228r2live" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" /></noscript>
+  <link rel="stylesheet" href="/styles.css?v=20261228qa" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Cognitive Debt" />
@@ -28,9 +29,9 @@
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "WebSite", "@id": "https://cognitivedebt.io/#website", "name": "Cognitive Debt", "url": "https://cognitivedebt.io/" },
-      { "@type": "Person", "@id": "https://www.jimkoetting.com/#person", "name": "Jim Koetting", "url": "https://www.jimkoetting.com", "sameAs": ["https://www.jimkoetting.com", "https://ceompublishing.com", "https://ceomconsulting.com", "https://read.jimkoetting.com/", "https://www.linkedin.com/in/jimkoetting/"] },
-      { "@type": "DefinedTerm", "name": "Cognitive Debt", "description": "The accumulated gap between what an organization and its people know and what they can reliably retrieve, trust, interpret, and act upon when the moment requires it.", "url": "https://cognitivedebt.io/insights/what-is-cognitive-debt" },
-      { "@type": "VideoObject", "name": "What Is Cognitive Debt?", "duration": "PT23M54S", "embedUrl": "https://www.youtube-nocookie.com/embed/L5aLVAlBIjk", "contentUrl": "https://www.youtube.com/watch?v=L5aLVAlBIjk", "thumbnailUrl": "https://cognitivedebt.io/signature-lost-capacity.jpg", "uploadDate": "2026-01-01" }
+      { "@type": "Person", "@id": "https://www.jimkoetting.com/#person", "name": "Jim Koetting", "url": "https://www.jimkoetting.com", "sameAs": ["https://ceompublishing.com", "https://www.ceomconsulting.com/", "https://read.jimkoetting.com/", "https://www.linkedin.com/in/jimkoetting/", "https://www.youtube.com/@CEOMConsulting"] },
+      { "@type": "DefinedTerm", "name": "Cognitive Debt", "description": "The accumulated gap between what an organization and its people know and what they can reliably retrieve, trust, interpret, and act upon when the moment requires it.", "url": "https://cognitivedebt.io/insights/what-is-cognitive-debt", "inDefinedTermSet": "https://cognitivedebt.io/#website" },
+      { "@type": "VideoObject", "name": "What Is Cognitive Debt?", "description": "Executive briefing by Jim Koetting explaining how organizational Cognitive Debt compounds across decisions, ownership, memory, and trust.", "duration": "PT23M54S", "embedUrl": "https://www.youtube-nocookie.com/embed/L5aLVAlBIjk", "contentUrl": "https://www.youtube.com/watch?v=L5aLVAlBIjk", "thumbnailUrl": "https://cognitivedebt.io/signature-lost-capacity.jpg", "uploadDate": "2026-01-01" }
     ]
   }
   </script>
@@ -42,7 +43,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Cognitive Debt Home">
-        <img src="/pick-mark.png" alt="Cognitive Debt mark" width="600" height="600" class="brand-pick-img" />
+        <img src="/pick-mark.png" alt="Cognitive Debt mark" width="32" height="32" class="brand-pick-img" />
         <span class="brand-wordmark">Cognitive Debt</span>
       </a>
 
@@ -59,6 +60,7 @@
         <a href="#dimensions">Framework</a>
         <a href="/insights/what-is-cognitive-debt">Insights</a>
         <a href="#about-jim">About Jim</a>
+        <a href="#briefing" class="btn btn-outline-light btn-sm">Request a Briefing</a>
         <a href="#diagnostic" class="btn btn-gold btn-sm nav-desktop-cta">Take the Assessment</a>
       </nav>
     </div>
@@ -84,11 +86,14 @@
         <figure class="art-figure">
           <img
             src="/signature-lost-capacity.jpg"
+            srcset="/signature-lost-capacity-640.jpg 640w, /signature-lost-capacity.jpg 1200w"
+            sizes="(max-width: 900px) 100vw, 560px"
             alt="Editorial illustration showing seven golden streams of organizational intelligence entering internal glass chambers where most loop back on themselves, while one clear golden beam breaks free toward the horizon."
             width="1200"
             height="675"
             class="art-frame"
             loading="eager"
+            fetchpriority="high"
           />
           <figcaption class="art-caption">
             <span>Capable people spend energy looping inside internal friction—leaving a fraction for customers.</span>
@@ -420,7 +425,7 @@
               <span id="diag-counter" style="font-size: 0.88rem; font-weight: 700; color: var(--muted);">Question 1 of 16</span>
             </div>
             <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="diag-progress" style="width: 6.25%"></div></div>
-            <h3 id="diag-question" style="font-size: 1.4rem;"></h3>
+            <h3 id="diag-question" style="font-size: 1.4rem;">Question 1 of 16</h3>
             <div class="likert-grid" role="radiogroup" aria-labelledby="diag-question">
               <button type="button" class="likert-btn" data-val="1"><span>1</span><span>Strongly Disagree</span></button>
               <button type="button" class="likert-btn" data-val="2"><span>2</span><span>Disagree</span></button>
@@ -438,7 +443,7 @@
             <div class="results-hero">
               <div>
                 <p class="eyebrow">Your Cognitive Debt Snapshot</p>
-                <h3 id="res-tier"></h3>
+                <h3 id="res-tier">Your Snapshot</h3>
                 <p id="res-desc" class="muted"></p>
                 <p class="muted" style="font-size: 0.86rem;">One respondent’s perspective suggests where to investigate first with your leadership team.</p>
               </div>
@@ -473,7 +478,7 @@
       <div class="container">
         <div class="author-grid">
           <img
-            src="https://cdn.prod.website-files.com/6921df4ae88b856846c404b4/6adfba20ba827ec87960d1d2_Jim%20Koetting%20Photo%202%20.jpg"
+            src="/jim-koetting.jpg"
             alt="Jim Koetting, creator of the Cognitive Debt framework"
             width="260"
             height="325"
@@ -502,7 +507,7 @@
         </div>
 
         <div class="video-box" id="film">
-          <button type="button" class="video-trigger" id="play-film-btn" aria-label="Play What Is Cognitive Debt executive film (23 minutes 54 seconds)">
+          <button type="button" class="video-trigger" id="play-film-btn">
             <span class="eyebrow eyebrow-gold" style="margin: 0;">Executive Film · 23:54 · Captions available</span>
             <span style="font-family: var(--font-serif); font-size: clamp(1.35rem, 2.6vw, 2rem);">What Is Cognitive Debt?</span>
             <span class="play-pill">▶ Play Executive Briefing (23:54)</span>
@@ -535,10 +540,14 @@
             </div>
             <div class="field"><label for="b-notes">What keeps happening at your company? *</label><textarea id="b-notes" name="notes" rows="4" required></textarea></div>
             <div class="form-err" id="b-err" role="alert" hidden></div>
+            <div class="form-status" id="b-status" role="status" aria-live="polite" hidden></div>
             <div class="cta-row">
               <button type="submit" class="btn btn-teal">Request a Briefing</button>
               <span class="muted" style="font-size: 0.9rem;">Or email <a href="mailto:me@jimkoetting.com" class="text-link">me@jimkoetting.com</a></span>
             </div>
+            <p class="muted" style="font-size: 0.84rem; margin-top: 12px;">
+              Your details are used only to respond to your inquiry. See our <a href="/privacy.html" class="text-link">Privacy Policy</a>.
+            </p>
           </form>
         </div>
       </div>
@@ -569,13 +578,13 @@
     <div class="container footer-grid">
       <div>
         <a href="#top" class="brand">
-          <img src="/pick-mark.png" alt="Cognitive Debt mark" width="600" height="600" class="brand-pick-img" />
+          <img src="/pick-mark.png" alt="Cognitive Debt mark" width="32" height="32" class="brand-pick-img" />
           <span class="brand-wordmark">Cognitive Debt</span>
         </a>
         <p style="margin-top: 12px; font-size: 0.9rem; color: var(--light-muted);">An organizational framework by Jim Koetting · Kansas City, Missouri.</p>
       </div>
       <div class="footer-col">
-        <h4>Framework</h4>
+        <p class="footer-heading">Framework</p>
         <ul>
           <li><a href="#what-is-cognitive-debt">What Is Cognitive Debt?</a></li>
           <li><a href="/insights/what-is-cognitive-debt">Foundational Essay</a></li>
@@ -585,16 +594,16 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Books &amp; Related Sites</h4>
+        <p class="footer-heading">Books &amp; Related Sites</p>
         <ul>
           <li><a href="https://ceompublishing.com" target="_blank" rel="noopener noreferrer">CEOM Publishing (Books)</a></li>
           <li><a href="https://www.jimkoetting.com" target="_blank" rel="noopener noreferrer">JimKoetting.com</a></li>
-          <li><a href="https://ceomconsulting.com" target="_blank" rel="noopener noreferrer">CEOM Consulting</a></li>
+          <li><a href="https://www.ceomconsulting.com/" target="_blank" rel="noopener noreferrer">CEOM Consulting</a></li>
           <li><a href="https://read.jimkoetting.com/" target="_blank" rel="noopener noreferrer">The Available Brain (Substack)</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Contact &amp; Legal</h4>
+        <p class="footer-heading">Contact &amp; Legal</p>
         <ul>
           <li><a href="mailto:me@jimkoetting.com">me@jimkoetting.com</a></li>
           <li><a href="/privacy.html">Privacy Policy</a></li>
@@ -785,17 +794,31 @@
 
     document.getElementById('briefing-form').addEventListener('submit', (e) => {
       e.preventDefault();
-      const f = e.currentTarget, err = document.getElementById('b-err');
+      const f = e.currentTarget;
+      const err = document.getElementById('b-err');
+      const status = document.getElementById('b-status');
       err.hidden = true;
+      err.textContent = '';
+      status.hidden = true;
+      status.textContent = '';
       if (f.hp_web.value.trim()) return;
       if (!f.first_name.value.trim() || !f.last_name.value.trim() || !f.company.value.trim() || !f.email.checkValidity() || !f.notes.value.trim()) {
         err.textContent = 'Please complete all required fields marked with *.';
-        err.hidden = false; return;
+        err.hidden = false;
+        return;
       }
       const subj = encodeURIComponent(`Cognitive Debt Briefing Request — ${f.company.value.trim()}`);
       const body = encodeURIComponent(`Name: ${f.first_name.value.trim()} ${f.last_name.value.trim()}\nOrganization: ${f.company.value.trim()}\nEmail: ${f.email.value.trim()}\n\nDetails:\n${f.notes.value.trim()}`);
-      err.innerHTML = `Your briefing request is ready — <a href="mailto:me@jimkoetting.com?subject=${subj}&body=${body}" class="text-link">click here to send via your email app</a> (or email me@jimkoetting.com directly).`;
-      err.hidden = false;
+      const link = document.createElement('a');
+      link.href = `mailto:me@jimkoetting.com?subject=${subj}&body=${body}`;
+      link.className = 'text-link';
+      link.textContent = 'send via your email app';
+      status.append(
+        document.createTextNode('Direct form delivery is being connected. Your entries are saved—'),
+        link,
+        document.createTextNode(' or email me@jimkoetting.com directly.')
+      );
+      status.hidden = false;
     });
   </script>
 </body>

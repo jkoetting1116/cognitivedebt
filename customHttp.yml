@@ -1,27 +1,19 @@
 customHeaders:
-  - pattern: '**/*'
+  - pattern: '**'
     headers:
-      - key: 'Referrer-Policy'
-        value: 'strict-origin-when-cross-origin'
-      - key: 'X-Frame-Options'
-        value: 'DENY'
+      - key: 'Strict-Transport-Security'
+        value: 'max-age=47304000; includeSubDomains'
       - key: 'X-Content-Type-Options'
         value: 'nosniff'
+      - key: 'X-Frame-Options'
+        value: 'DENY'
+      - key: 'Referrer-Policy'
+        value: 'strict-origin-when-cross-origin'
+      - key: 'Permissions-Policy'
+        value: 'camera=(), microphone=(), geolocation=()'
       - key: 'Content-Security-Policy'
-        value: "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://*.execute-api.us-east-1.amazonaws.com https://flow.zoho.com https://crm.zoho.com https://*.zohoapis.com; frame-ancestors 'none';"
-  - pattern: '*.css'
+        value: "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://*.execute-api.us-east-1.amazonaws.com https://*.lambda-url.us-east-1.on.aws; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:"
+  - pattern: '**/*.{css,js,png,jpg,jpeg,webp,svg,ico,woff2}'
     headers:
       - key: 'Cache-Control'
-        value: 'public, max-age=86400'
-  - pattern: '*.jpg'
-    headers:
-      - key: 'Cache-Control'
-        value: 'public, max-age=604800'
-  - pattern: '*.png'
-    headers:
-      - key: 'Cache-Control'
-        value: 'public, max-age=604800'
-  - pattern: '*.ico'
-    headers:
-      - key: 'Cache-Control'
-        value: 'public, max-age=604800'
+        value: 'public, max-age=31536000, immutable'
