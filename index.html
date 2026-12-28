@@ -850,8 +850,8 @@
       document.getElementById('film').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/L5aLVAlBIjk?rel=0&autoplay=1&cc_load_policy=1" title="What Is Cognitive Debt? — Jim Koetting" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="video-iframe"></iframe>';
     });
 
-    // AWS Lambda -> Zoho Flow proxy URL (populated once cognitivedebt-zoho-proxy Lambda is connected)
-    const BRIEFING_LAMBDA_ENDPOINT = '';
+    // AWS Lambda -> Zoho Flow proxy URL (secret webhook URL stays strictly in Lambda env vars)
+    const BRIEFING_LAMBDA_ENDPOINT = 'https://srun7ktjnd72rkl5nouvaseoum0prijq.lambda-url.us-east-1.on.aws/';
 
     document.getElementById('briefing-form').addEventListener('submit', async (e) => {
       e.preventDefault();
