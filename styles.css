@@ -4,23 +4,23 @@
    ========================================================================== */
 
 :root {
-  --navy: #122620;
-  --navy-elevated: #1a342c;
-  --ivory: #f9f7f2;
+  --navy: #16181b;
+  --navy-elevated: #202327;
+  --ivory: #f2f0eb;
   --white: #ffffff;
-  --ink: #16211d;
-  --muted: #505d58;
-  --light-text: #f6f3ec;
-  --light-muted: #c4cec9;
+  --ink: #1c1e20;
+  --muted: #54585e;
+  --light-text: #f2f0eb;
+  --light-muted: #c2c0ba;
 
   --accent: #8c6b2a;
   --accent-hover: #73561e;
-  --gold: #c8a45d;
+  --gold: #c6a15b;
   --gold-dark: #8c6b2a;
   --sage: #2e5e4e;
   --debt-alert: #9e3b33;
-  --border: #e2dfd6;
-  --border-dark: #26453b;
+  --border: #e1ded6;
+  --border-dark: #2c3035;
 
   --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -107,9 +107,13 @@ p { margin: 0 0 16px; }
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 20px; }
 
-.brand { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
-.brand-dot { width: 11px; height: 11px; border-radius: 2px; background: var(--accent); display: inline-block; }
-.brand-name { font-family: var(--font-serif); font-size: 1.28rem; font-weight: 700; color: var(--navy); }
+.brand { display: inline-flex; align-items: center; gap: 11px; white-space: nowrap; }
+.brand-pick-img { width: 38px; height: 38px; border-radius: 6px; object-fit: cover; flex-shrink: 0; }
+.brand-wordmark {
+  font-family: var(--font-sans); font-size: 0.96rem; font-weight: 700;
+  letter-spacing: 0.22em; color: var(--navy);
+}
+.brand-wordmark-light { color: var(--light-text); }
 
 .primary-nav { display: flex; align-items: center; gap: 22px; }
 .primary-nav a:not(.btn) { font-size: 0.9rem; font-weight: 700; color: var(--muted); white-space: nowrap; padding: 8px 2px; }
@@ -133,9 +137,34 @@ p { margin: 0 0 16px; }
 .section-intro-light { color: var(--light-muted); }
 
 /* Hero — fits cleanly above 900px fold */
-.hero { padding: 60px 0 72px; }
-.hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; align-items: center; }
+.hero { padding: 56px 0 68px; }
+.hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; }
 .hero-meta { margin-top: 16px; margin-bottom: 0; font-size: 0.85rem; color: var(--light-muted); }
+
+.hero-pick-showcase {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 28px 24px; text-align: center;
+  background: radial-gradient(circle at 50% 42%, rgba(198, 161, 91, 0.12), transparent 68%);
+  border: 1px solid var(--border-dark); border-radius: var(--radius-lg);
+}
+.hero-pick-img { width: min(290px, 100%); height: auto; border-radius: var(--radius); }
+.hero-pick-wordmark {
+  margin: 12px 0 4px; font-family: var(--font-sans); font-size: 1.08rem; font-weight: 500;
+  letter-spacing: 0.28em; color: var(--light-text);
+}
+.hero-pick-domain {
+  margin: 0; font-size: 0.86rem; letter-spacing: 0.14em; color: var(--gold);
+}
+
+.pick-quotes-col { display: grid; gap: 18px; }
+.pull-quote-featured {
+  font-size: 1.42rem; background: var(--ivory); padding: 22px 24px;
+  border-left: 4px solid var(--gold); border-radius: var(--radius);
+}
+.pick-bridge {
+  margin-top: 20px; padding: 14px 18px; background: var(--ivory);
+  border-left: 3px solid var(--sage); border-radius: var(--radius); font-size: 0.94rem;
+}
 
 .framed-art {
   width: 100%; border-radius: var(--radius-lg);
