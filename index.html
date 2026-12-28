@@ -716,8 +716,8 @@
     }));
     updateCalculator();
 
-    // GA4 Privacy-Safe Event Helper (activates once GA4_MEASUREMENT_ID is set; never sends PII or inputs)
-    const GA4_MEASUREMENT_ID = '';
+    // GA4 Privacy-Safe Event Helper (never sends PII or calculator inputs)
+    const GA4_MEASUREMENT_ID = 'G-NLDKH21M1H';
     if (GA4_MEASUREMENT_ID) {
       const gs = document.createElement('script');
       gs.async = true;
