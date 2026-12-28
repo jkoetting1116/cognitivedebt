@@ -337,7 +337,12 @@
     </div>
   </footer>
 
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLDKH21M1H"></script>
   <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NLDKH21M1H', { anonymize_ip: true });
     document.getElementById('year').textContent = new Date().getFullYear();
     const t = document.querySelector('.nav-toggle'), n = document.getElementById('primary-nav');
     if (t && n) {
