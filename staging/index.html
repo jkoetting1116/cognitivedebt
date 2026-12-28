@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cognitive Debt | Organizational Framework by Jim Koetting (Staging Preview)</title>
-  <meta name="description" content="How much of your organization’s intelligence is being consumed by the organization itself? Explore the Cognitive Debt framework, cost calculator, and 16-question assessment." />
+  <title>Cognitive Debt | Organizational Framework by Jim Koetting (Round-2 Staging)</title>
+  <meta name="description" content="How much of your organization’s intelligence is being consumed by the organization itself? Estimate your tied-up capacity and take the 16-question assessment." />
   <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://cognitivedebt.io/" />
 
@@ -15,16 +15,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" />
-  <link rel="stylesheet" href="/staging/styles.css?v=20261228s1" />
+  <link rel="stylesheet" href="/staging/styles.css?v=20261228r2" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- 1. Header -->
+  <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Cognitive Debt Home">
-        <img src="/pick-mark.png" alt="Cognitive Debt logo" width="600" height="600" class="brand-pick-img" />
+        <img src="/pick-mark.png" alt="Cognitive Debt mark" width="600" height="600" class="brand-pick-img" />
         <span class="brand-wordmark">Cognitive Debt</span>
       </a>
 
@@ -47,333 +47,324 @@
   </header>
 
   <main id="main-content">
-    <!-- 2 & 3. Hero + Signature Interactive Order Illustration -->
+    <!-- 1. Simplified First Screen + Signature Keynote Visual -->
     <section class="section section-first section-dark hero" id="what-is-cognitive-debt">
-      <span id="the-pick" aria-hidden="true"></span>
       <div class="container split-grid">
         <div>
-          <p class="eyebrow eyebrow-gold">Organizational Cognitive Debt · An organizational framework by Jim Koetting</p>
+          <p class="eyebrow eyebrow-gold">An organizational framework by Jim Koetting</p>
           <h1>How much of your organization’s intelligence is being consumed by the organization itself?</h1>
           <p class="lead lead-light">
-            Your team made a decision on Monday. By Thursday, three departments are still trying to
-            figure out what it meant.
-          </p>
-          <p>
-            Cognitive Debt builds when unresolved problems force people to spend time and attention
-            solving the same issue again and again.
+            Cognitive Debt is the accumulated gap between what an organization and its people know and
+            what they can reliably retrieve, trust, interpret, and act upon when the moment requires it.
           </p>
           <div class="cta-row">
             <a href="#cost" class="btn btn-gold">Estimate the cost ↓</a>
-            <a href="/insights/what-is-cognitive-debt" class="btn btn-outline-light">Read: What Is Cognitive Debt?</a>
+            <a href="/insights/what-is-cognitive-debt" class="text-link">Read the full definition →</a>
           </div>
         </div>
 
-        <!-- 3. Signature Illustration: One Customer Order (Interactive, No Auto-Loop) -->
-        <figure class="order-figure">
-          <p class="eyebrow eyebrow-gold" style="margin-bottom: 6px;">One order · Two meanings of “ready”</p>
-          <svg viewBox="0 0 460 300" role="img" aria-labelledby="order-svg-title">
-            <title id="order-svg-title">One customer order travels from Sales (signed) to Operations (specifications box empty), triggering an amber return arrow back to Sales while Production waits.</title>
-            <defs>
-              <marker id="arr-gold" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3">
-                <path fill="#eab840" d="M0 0L6 3 0 6Z" />
-              </marker>
-              <marker id="arr-teal" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3">
-                <path fill="#8fd6cb" d="M0 0L6 3 0 6Z" />
-              </marker>
-            </defs>
-
-            <!-- Department headers -->
-            <g fill="#f9f7eb" font-size="14" font-weight="700" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif">
-              <text x="72" y="34">Sales</text>
-              <text x="230" y="34">Operations</text>
-              <text x="388" y="34">Production</text>
-            </g>
-            <g fill="#a6dcd3" font-size="12.5" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif">
-              <text x="72" y="54">Signed</text>
-              <text x="230" y="54" id="ops-status">Specs missing</text>
-              <text x="388" y="54" id="prod-status">Waiting</text>
-            </g>
-
-            <!-- Connector arrows -->
-            <g fill="none" stroke-width="2.5">
-              <path d="M116 128 H172" stroke="#eab840" marker-end="url(#arr-gold)" />
-              <path id="forward-arrow" d="M288 128 H342" stroke="#8fd6cb" stroke-dasharray="5 5" marker-end="url(#arr-teal)" />
-              <path id="return-loop" d="M230 184 V234 Q230 252 210 252 H92 Q72 252 72 232 V186" stroke="#eab840" marker-end="url(#arr-gold)" />
-            </g>
-
-            <!-- Small Order Document at Sales -->
-            <g transform="translate(36, 86)">
-              <rect width="72" height="90" rx="6" fill="#102e37" stroke="#eab840" stroke-width="2" />
-              <line x1="14" y1="22" x2="58" y2="22" stroke="#c6d6d9" stroke-width="2" />
-              <line x1="14" y1="36" x2="48" y2="36" stroke="#c6d6d9" stroke-width="2" />
-              <rect x="14" y="54" width="14" height="14" rx="2" fill="none" stroke="#8fd6cb" stroke-width="2" />
-              <path d="M17 61 L20 64 L25 57" fill="none" stroke="#8fd6cb" stroke-width="2" stroke-linecap="round" />
-              <text x="34" y="65" fill="#f9f7eb" font-size="10" font-family="DM Sans, sans-serif">Signed</text>
-            </g>
-
-            <!-- Order Check at Operations (Empty vs Checked Specs Box) -->
-            <g transform="translate(182, 86)">
-              <rect width="96" height="90" rx="6" fill="#102e37" stroke="#eab840" stroke-width="2" id="ops-doc" />
-              <text x="48" y="24" fill="#f9f7eb" font-size="11" font-weight="700" text-anchor="middle" font-family="DM Sans, sans-serif">Order #402</text>
-              <rect x="14" y="38" width="16" height="16" rx="2" fill="none" stroke="#eab840" stroke-width="2" id="specs-box" />
-              <path id="specs-check" d="M17 46 L21 50 L27 42" fill="none" stroke="#8fd6cb" stroke-width="2.5" stroke-linecap="round" style="display:none" />
-              <text x="38" y="50" fill="#f9f7eb" font-size="11" font-family="DM Sans, sans-serif">Specs</text>
-              <text x="48" y="74" fill="#eab840" font-size="10.5" text-anchor="middle" font-family="DM Sans, sans-serif" id="ops-note">Incomplete</text>
-            </g>
-
-            <!-- Production Slot -->
-            <g transform="translate(352, 86)">
-              <rect width="72" height="90" rx="6" fill="#102e37" stroke="#8fd6cb" stroke-width="2" stroke-dasharray="4 4" id="prod-box" />
-              <circle cx="36" cy="40" r="14" fill="none" stroke="#8fd6cb" stroke-width="2" />
-              <path id="prod-icon-wait" d="M36 33 V41 L41 44" fill="none" stroke="#8fd6cb" stroke-width="2" stroke-linecap="round" />
-              <path id="prod-icon-ok" d="M29 40 L34 45 L43 35" fill="none" stroke="#eab840" stroke-width="2.5" stroke-linecap="round" style="display:none" />
-              <text x="36" y="74" fill="#a6dcd3" font-size="10.5" text-anchor="middle" font-family="DM Sans, sans-serif" id="prod-slot-label">Idle slot</text>
-            </g>
-
-            <text x="151" y="276" fill="#eab840" font-size="13" font-weight="700" text-anchor="middle" font-family="DM Sans, sans-serif" id="return-label">Back to sales for clarification</text>
-          </svg>
-
-          <figcaption class="order-caption" id="order-caption" aria-live="polite">
-            The customer signed. Operations still needs the specifications. Who calls the customer back?
+        <figure class="art-figure">
+          <img
+            src="/staging/signature-lost-capacity.jpg"
+            alt="Editorial illustration showing seven golden streams of organizational intelligence entering internal glass chambers where most loop back on themselves, while one clear golden beam breaks free toward the horizon."
+            width="1200"
+            height="675"
+            class="art-frame"
+            loading="eager"
+          />
+          <figcaption class="art-caption">
+            <span>Capable people spend energy looping inside internal friction—leaving a fraction for customers.</span>
+            <a href="/staging/signature-lost-capacity.jpg" download="Cognitive-Debt-Lost-Capacity-16x9.jpg" class="text-link" style="font-size: 0.82rem;">Keynote still (16:9) ↓</a>
           </figcaption>
-          <button type="button" class="btn btn-gold order-toggle-btn" id="order-toggle" aria-pressed="false">
-            Agree on what “ready” means →
-          </button>
         </figure>
       </div>
     </section>
 
-    <!-- 4. Recognition — Six Equally Weighted Scenes -->
-    <section class="section section-paper" id="recognition">
+    <!-- 2. Recognition & Hidden Dependency -->
+    <section class="section section-paper" id="success">
+      <div class="container">
+        <div class="narrow">
+          <p class="eyebrow">01 · Recognition</p>
+          <h2>What if your success is hiding the problem?</h2>
+          <p class="recognition-lead">
+            “If your five most capable employees took the same two weeks off, what would you discover
+            about the way your business actually works?”
+          </p>
+          <p class="lead">
+            We keep hitting our numbers because a handful of people keep rescuing the work. What else
+            could they accomplish if they didn’t have to?
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="editorial-card">
+            <p class="eyebrow" style="margin-bottom: 6px;">Communication &amp; Alignment</p>
+            <h3>A decision that keeps coming back</h3>
+            <p>Monday’s meeting ends with agreement. By Thursday, three departments are still reconstructing what it meant—and quietly working from different assumptions.</p>
+          </article>
+
+          <article class="editorial-card">
+            <p class="eyebrow" style="margin-bottom: 6px;">Relational Trust</p>
+            <h3>Bad news that arrives too late</h3>
+            <p>Someone spotted the risk on Tuesday. The first time leadership heard about it was after the deadline passed—because speaking up felt riskier than staying quiet.</p>
+          </article>
+
+          <article class="editorial-card">
+            <p class="eyebrow" style="margin-bottom: 6px;">Hidden Dependency</p>
+            <h3>Work that stops when one person is away</h3>
+            <p>Your best operators know who to call, which report to ignore, and how to push an urgent order through—quietly compensating for friction the system never fixed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. The Economics of Cognitive Debt (4-Stage Editorial Illustration + Sales/Ops Demo) -->
+    <section class="section section-white" id="economics">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">01 · Recognition</p>
-          <h2>Where did your team spend its attention this week?</h2>
+          <p class="eyebrow">02 · The Economics of Cognitive Debt</p>
+          <h2>How one unresolved ambiguity compounds across the business</h2>
+          <p class="lead">
+            Not every meeting or quality check is waste. Cognitive Debt is the repeat friction that
+            accumulates when two teams never resolve the same underlying gap. <em>(Illustrative scenario below.)</em>
+          </p>
         </div>
 
-        <div class="scenes-grid">
-          <article class="scene-card">
-            <svg class="scene-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M9 21A16 16 0 1 1 11 34M8 10v12h12M18 26l5 5 10-13" />
-            </svg>
-            <h3>Reopening a decision</h3>
-            <p>Monday’s meeting ends with agreement. Friday’s starts with “I thought we decided something else.”</p>
+        <img
+          src="/staging/economics-four-stages.jpg"
+          alt="Four-panel editorial progression: (1) misaligned beams with a spark gap representing accumulation, (2) repeating golden loops representing interest, (3) stacked approval gates with a congested queue representing compounding, and (4) an aligned bridge with a smooth golden stream representing recovery."
+          width="1200"
+          height="675"
+          class="economics-art"
+          loading="lazy"
+        />
+
+        <div class="stages-4">
+          <article class="stage-card">
+            <span class="stage-num">01 · Accumulation</span>
+            <h3>Two meanings of “ready”</h3>
+            <p>Sales marks an order ready when signed. Operations considers it ready only when technical specifications are confirmed.</p>
           </article>
 
-          <article class="scene-card">
-            <svg class="scene-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 8h17v27H4zM27 13h17v27H27zM8 15h9M8 21h9M31 20h9M31 26h9M9 28h4M35 33h5" />
-            </svg>
-            <h3>Checking which version is right</h3>
-            <p>Two departments arrive with different forecasts. The team spends the first half hour verifying numbers.</p>
+          <article class="stage-card">
+            <span class="stage-num">02 · Interest</span>
+            <h3>Clarifying the same issue</h3>
+            <p>Every order triggers another phone call, Slack thread, and customer follow-up to resolve the exact same gap.</p>
           </article>
 
-          <article class="scene-card">
-            <svg class="scene-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 6h38v25H26L13 42V31H5zM20 13v11M28 13v11" />
-            </svg>
-            <h3>Waiting to speak up</h3>
-            <p>Someone spotted the risk on Tuesday. The first time you heard about it was after the deadline passed.</p>
+          <article class="stage-card">
+            <span class="stage-num">03 · Compounding</span>
+            <h3>Queues and expediting</h3>
+            <p>Someone adds an extra approval gate. A backlog forms. Managers spend their week expediting exceptions.</p>
           </article>
 
-          <article class="scene-card">
-            <svg class="scene-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M8 24h14l10-12M22 24l10 12M28 12h6v6M28 36h6v-6" />
-            </svg>
-            <h3>Waiting for permission</h3>
-            <p>Two managers thought the other had the final call.</p>
+          <article class="stage-card stage-card-recovery">
+            <span class="stage-num">04 · Recovery</span>
+            <h3>Shared definition at handoff</h3>
+            <p>Both teams agree on what must be complete before handoff—freeing that time and attention to serve customers.</p>
           </article>
+        </div>
 
-          <article class="scene-card">
-            <svg class="scene-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M10 6h18l10 10v26H10zM28 6v10h10M16 24h16M16 32h9" />
-              <path d="M29 32h4" stroke-dasharray="2 3" />
-            </svg>
-            <h3>Rebuilding lost knowledge</h3>
-            <p>The person who knew why we did it that way left last month.</p>
-          </article>
-
-          <article class="scene-card">
-            <svg class="scene-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="6" y="8" width="16" height="30" rx="2" />
-              <rect x="26" y="8" width="16" height="30" rx="2" />
-              <path d="M10 16h8M10 22h6M30 16h8M30 22h8M19 30l10-6" />
-            </svg>
-            <h3>Reviewing AI output</h3>
-            <p>Two teams generated polished plans from different assumptions.</p>
-          </article>
+        <!-- Concrete Interactive Sales & Operations Example -->
+        <div class="handoff-demo" aria-live="polite">
+          <div class="handoff-demo-top">
+            <div>
+              <p class="eyebrow eyebrow-gold" style="margin-bottom: 4px;">Illustrative Handoff · Sales &amp; Operations</p>
+              <h3 style="color: #fff; margin: 0;" id="handoff-heading">Current handoff: Two meanings of “ready”</h3>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="handoff-toggle" aria-pressed="false">
+              See the recovered handoff →
+            </button>
+          </div>
+          <div class="handoff-steps">
+            <div class="handoff-pill">
+              <strong>Sales</strong>
+              <span id="hd-sales">Customer signs. Order released immediately as “ready.”</span>
+            </div>
+            <div class="handoff-pill">
+              <strong>Operations</strong>
+              <span id="hd-ops">Specifications missing. Order held and sent back to Sales for clarification.</span>
+            </div>
+            <div class="handoff-pill">
+              <strong>Production</strong>
+              <span id="hd-prod">Waiting on confirmation; build slot reassigned while teams follow up.</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Full-Width Editorial Break: Success Hiding the Problem -->
-    <section class="section section-dark" id="hidden-dependency">
-      <div class="container split-grid">
-        <div>
-          <p class="eyebrow eyebrow-gold">02 · Hidden Dependency</p>
-          <h2>What if your success is hiding the problem?</h2>
-          <p class="lead lead-light">
-            Your best people know who to call, which report to ignore, and how to get an urgent order
-            through. What happens when they’re on vacation?
-          </p>
-          <p>
-            Heroic workarounds keep deliveries moving—while masking the structural friction that
-            forces every exception through a single pair of hands.
-          </p>
-        </div>
-
-        <figure class="success-figure">
-          <svg viewBox="0 0 440 220" role="img" aria-labelledby="hero-dep-title">
-            <title id="hero-dep-title">Three separate department requests all route through one key employee who resolves exceptions before orders reach Production.</title>
-            <g fill="none" stroke="#8fd6cb" stroke-width="2" opacity="0.85">
-              <path d="M98 44 Q155 44 195 104" />
-              <path d="M98 110 H190" />
-              <path d="M98 176 Q155 176 195 116" />
-            </g>
-            <path d="M250 110 H336" fill="none" stroke="#eab840" stroke-width="2.8" />
-            <polygon points="334,104 346,110 334,116" fill="#eab840" />
-
-            <g fill="#102e37" stroke="#8fd6cb" stroke-width="1.8">
-              <rect x="16" y="26" width="82" height="36" rx="5" />
-              <rect x="16" y="92" width="82" height="36" rx="5" />
-              <rect x="16" y="158" width="82" height="36" rx="5" />
-              <rect x="348" y="88" width="76" height="44" rx="5" stroke="#eab840" />
-            </g>
-            <g fill="#f9f7eb" font-size="11.5" text-anchor="middle" font-family="DM Sans, sans-serif">
-              <text x="57" y="48">Sales</text>
-              <text x="57" y="114">Operations</text>
-              <text x="57" y="180">Finance</text>
-              <text x="386" y="114">Shipped</text>
-            </g>
-
-            <!-- Single Key Operator Node -->
-            <circle cx="220" cy="110" r="30" fill="#102e37" stroke="#eab840" stroke-width="2.5" />
-            <circle cx="220" cy="102" r="7" fill="none" stroke="#eab840" stroke-width="2" />
-            <path d="M207 124 Q220 113 233 124" fill="none" stroke="#eab840" stroke-width="2" stroke-linecap="round" />
-            <text x="220" y="160" fill="#eab840" font-size="11.5" font-weight="700" text-anchor="middle" font-family="DM Sans, sans-serif">One go-to person</text>
-            <text x="220" y="176" fill="#c6d6d9" font-size="10.5" text-anchor="middle" font-family="DM Sans, sans-serif">Quietly resolves every exception</text>
-          </svg>
-          <figcaption>Illustrative routing: the system depends on one person’s informal memory rather than shared clarity.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 6. Cost Calculator -->
-    <section class="section section-white" id="cost">
-      <div class="container split-grid">
-        <div>
-          <p class="eyebrow">03 · Cost Illustration</p>
+    <!-- 4. Expanded Cost & Recovery Calculator -->
+    <section class="section section-paper" id="cost">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">03 · Capacity &amp; Recovery Calculator</p>
           <h2>You’re already paying for capacity you cannot fully access.</h2>
-          <p class="muted">
-            Initial numbers below are <strong>illustrative</strong>. Adjust them to reflect your own
-            organization and see how much annual capacity is tied up in avoidable repeat work.
+          <p class="lead">
+            Adjust these illustrative employment-cost assumptions to see how much capacity is tied up
+            in avoidable repeat work—and what recovering even a fraction of it gives back.
           </p>
+        </div>
 
+        <div class="calc-grid">
           <div class="calc-inputs">
             <div class="calc-field">
-              <label for="calc-people">People affected (whole number)</label>
+              <label for="calc-people">People affected</label>
               <input type="number" id="calc-people" min="1" step="1" value="100" inputmode="numeric" />
+              <span class="calc-helper">Whole number of employees working inside the affected workflows.</span>
             </div>
+
             <div class="calc-field">
-              <label for="calc-salary">Annual cost per person, including benefits ($)</label>
+              <label for="calc-salary">Annual employment cost per person, including benefits ($)</label>
               <input type="number" id="calc-salary" min="0" step="1000" value="100000" inputmode="numeric" />
             </div>
+
             <div class="calc-field">
-              <label for="calc-share">Estimated share spent on avoidable work: <strong id="calc-pct-label">10%</strong></label>
+              <label for="calc-share">Estimated share of capacity tied up in avoidable work: <strong id="calc-share-lbl">10%</strong></label>
               <input type="range" id="calc-share" min="0" max="100" step="1" value="10" />
             </div>
+
+            <div class="calc-field">
+              <label for="calc-recover">What share of that time could you recover? <strong id="calc-recover-lbl">25%</strong></label>
+              <input type="range" id="calc-recover" min="0" max="100" step="1" value="25" />
+              <span class="calc-helper">Applies strictly to the portion already tied up above (0–100%).</span>
+            </div>
+
             <div class="calc-error" id="calc-error" role="alert" hidden></div>
           </div>
-        </div>
 
-        <figure class="calc-output-card">
-          <p class="eyebrow eyebrow-gold" style="margin-bottom: 4px;">Annual capacity tied up (illustrative)</p>
-          <output id="calc-amount" class="calc-amount" aria-live="polite">$1,000,000</output>
-          <svg viewBox="0 0 400 32" aria-hidden="true" style="width: 100%; display: block; margin-top: 12px;">
-            <rect y="6" width="400" height="20" rx="4" fill="#2c5861" />
-            <rect id="calc-bar" y="6" width="40" height="20" rx="4" fill="#eab840" />
-          </svg>
-          <div class="calc-bar-legend">
-            <span id="calc-bar-text">10% ($1,000,000) tied up in avoidable work</span>
-            <span>100% total capacity</span>
-          </div>
-          <p style="margin-top: 16px; font-size: 0.9rem;">
-            Yellow shows the share you selected. This estimate values time at employment cost. It does
-            not predict cash savings.
-          </p>
-          <details class="calc-details">
-            <summary>See the calculation</summary>
-            <p style="margin-top: 8px; margin-bottom: 0;">
-              <strong>People affected × annual cost per person × estimated share.</strong> Start with
-              one recurring problem and check the hours against actual work.
+          <figure class="calc-results-card">
+            <div class="calc-primary-metric">
+              <p class="eyebrow eyebrow-gold" style="margin-bottom: 2px;">Annual cost equivalent tied up (illustrative)</p>
+              <output id="out-annual" class="calc-big-num" aria-live="polite">$1,000,000</output>
+            </div>
+
+            <dl class="calc-metrics-grid">
+              <div class="metric-box">
+                <dt>Monthly cost equivalent</dt>
+                <dd id="out-monthly">$83,333</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Full-time capacity equivalent</dt>
+                <dd id="out-fte">10 people</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Annual hours (at 2,080 / person)</dt>
+                <dd id="out-hours">20,800 hours</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Tied-up share</dt>
+                <dd id="out-share-pct">10% of payroll</dd>
+              </div>
+            </dl>
+
+            <div class="calc-recovery-highlight">
+              <p class="eyebrow eyebrow-gold" style="margin-bottom: 4px;">Potential Capacity Recovered (<span id="out-rec-pct">25%</span> of tied-up time)</p>
+              <div class="calc-recovery-grid">
+                <div>
+                  <span class="calc-recovery-num" id="out-rec-dollars">$250,000</span>
+                  <span style="font-size: 0.84rem; color: var(--light-muted);">annual equivalent</span>
+                </div>
+                <div>
+                  <span class="calc-recovery-num" id="out-rec-hours">5,200 hours</span>
+                  <span style="font-size: 0.84rem; color: var(--light-muted);">returned per year</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-bar-wrap">
+              <svg viewBox="0 0 400 26" aria-hidden="true" style="width: 100%; display: block;">
+                <rect y="4" width="400" height="18" rx="4" fill="#254c54" />
+                <rect id="bar-tied" y="4" width="40" height="18" rx="4" fill="#4f9d92" />
+                <rect id="bar-rec" y="4" width="10" height="18" rx="4" fill="#eab840" />
+              </svg>
+              <div class="calc-bar-legend">
+                <span><strong style="color: var(--gold);">■</strong> Recoverable portion</span>
+                <span><strong style="color: #4f9d92;">■</strong> Tied-up capacity</span>
+              </div>
+            </div>
+
+            <p style="margin-top: 16px; font-size: 0.86rem; color: var(--light-muted);">
+              Figures are illustrative employment-cost equivalents only. They do not predict cash
+              savings, headcount reductions, or guaranteed returns.
             </p>
-          </details>
-        </figure>
+
+            <details class="calc-details">
+              <summary>See assumptions &amp; calculation</summary>
+              <p style="margin-top: 8px; margin-bottom: 0; color: var(--light-muted);">
+                Calculated from unrounded values: Annual cost = People × Annual employment cost ×
+                Tied-up share. Monthly = Annual ÷ 12 (rounded). Full-time equivalent = People ×
+                Tied-up share. Hours = FTE × 2,080. Recovered capacity = Tied-up × Recovery share.
+              </p>
+            </details>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- 7. Framework — The 8 Dimensions (24-unit grid, 1.75 rounded stroke icons) -->
+    <!-- 5. AI & Adaptive Operational Intelligence (Bringing Back ai-amplifier.jpg) -->
+    <section class="section section-white" id="ai-leadership">
+      <div class="container split-grid">
+        <div>
+          <img
+            src="/ai-amplifier.jpg"
+            alt="Editorial prism illustration on warm paper showing tangled lines entering a translucent prism and emerging as aligned beams."
+            width="1000"
+            height="750"
+            class="art-frame-light"
+            loading="lazy"
+          />
+        </div>
+
+        <div>
+          <p class="eyebrow">04 · AI &amp; Adaptive Operational Intelligence</p>
+          <h2>What happens when you accelerate an unaligned system?</h2>
+          <blockquote class="pull-quote">
+            “When output becomes unlimited, judgment becomes priceless.™”
+          </blockquote>
+          <p>
+            AI multiplies whatever clarity—or friction—already exists. Paying down Cognitive Debt
+            builds <strong>Adaptive Operational Intelligence</strong>: an organization’s ability to
+            notice change, make sense of it together, and act on what it learns.
+          </p>
+
+          <div class="aoi-steps">
+            <div class="aoi-step"><strong>1. Notice</strong><span>Surface friction early without blame</span></div>
+            <div class="aoi-step"><strong>2. Make Sense</strong><span>Align definitions across teams</span></div>
+            <div class="aoi-step"><strong>3. Act</strong><span>Assign clear owners &amp; handoffs</span></div>
+            <div class="aoi-step"><strong>4. Learn</strong><span>Keep rationale in shared memory</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Framework — The 8 Dimensions (Bringing Back capacity-architecture.jpg) -->
     <section class="section section-paper" id="dimensions">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">04 · The Framework</p>
+          <p class="eyebrow">05 · The Framework</p>
           <h2>Where does the repeat work begin?</h2>
           <p class="lead">
-            The Cognitive Debt Framework examines organizational friction across eight interconnected
-            dimensions.
+            The Cognitive Debt Framework maps organizational friction across eight interconnected
+            dimensions—giving leadership teams a shared language for what to investigate first.
           </p>
         </div>
+
+        <img
+          src="/capacity-architecture.jpg"
+          alt="Architectural editorial illustration showing eight balanced illuminated pillars converging toward a calm horizon."
+          width="1200"
+          height="675"
+          class="dims-banner"
+          loading="lazy"
+        />
 
         <div class="dims-grid" id="framework-dims-grid"></div>
       </div>
     </section>
 
-    <!-- 8. AI & Leadership + Adaptive Operational Intelligence -->
-    <section class="section section-white" id="ai-leadership">
-      <div class="container narrow">
-        <p class="eyebrow">05 · AI and Leadership</p>
-        <h2>What exactly have we accelerated?</h2>
-        <p>
-          AI tools make it effortless to produce polished plans, decks, and summaries. When two
-          departments optimize for different definitions of success, faster output simply creates
-          more confident misalignment.
-        </p>
-
-        <div class="plans-grid">
-          <article class="plan-card">
-            <p class="eyebrow" style="margin-bottom: 6px;">Sales Plan</p>
-            <h3>Optimizes for orders signed</h3>
-            <p class="muted">AI drafts proposals faster, accelerates deal close, and pushes signed contracts into the queue immediately.</p>
-            <span class="plan-status">Dashboard reads: On target</span>
-          </article>
-          <article class="plan-card plan-card-alt">
-            <p class="eyebrow" style="margin-bottom: 6px;">Operations Plan</p>
-            <h3>Optimizes for orders ready to build</h3>
-            <p class="muted">AI flags missing specifications, holds incomplete orders, and protects production schedules from rework.</p>
-            <span class="plan-status">Dashboard reads: On target</span>
-          </article>
-        </div>
-
-        <blockquote class="pull-quote">
-          “When output becomes unlimited, judgment becomes priceless.™”
-        </blockquote>
-
-        <div class="aoi-box">
-          <p class="eyebrow" style="margin-bottom: 6px;">Adaptive Operational Intelligence</p>
-          <p style="color: var(--text); font-weight: 500;">
-            <strong>Adaptive Operational Intelligence</strong> is an organization’s ability to notice
-            change, make sense of it together, and act on what it learns.
-          </p>
-          <p class="muted" style="margin-bottom: 0; font-size: 0.94rem;">
-            In the order example above, that means Sales and Operations agree on what “ready” means
-            before automating handoffs—so speed and reliability reinforce each other.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Interactive 16-Question Assessment -->
-    <section class="section section-paper" id="diagnostic">
+    <!-- 7. Interactive 16-Question Assessment -->
+    <section class="section section-white" id="diagnostic">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">06 · Self-Assessment</p>
@@ -387,8 +378,8 @@
               <h3>Explore your eight dimensions</h3>
               <p class="muted">
                 Rate 16 concise statements (two per dimension) on a 1–5 scale. Your answers stay
-                privately in your browser. One respondent’s perspective suggests where to investigate
-                first—not a final organizational audit.
+                privately in your browser. One person’s perspective is a starting point for
+                investigation—not an organizational audit or dollar estimate.
               </p>
               <div class="cta-row">
                 <button type="button" class="btn btn-teal" id="diag-start-btn">Start the 16-Question Assessment</button>
@@ -399,7 +390,7 @@
               <p class="eyebrow" style="margin-bottom: 12px;">Illustrative Result (Sample Output)</p>
               <div id="sample-bars"></div>
               <p class="muted" style="font-size: 0.84rem; margin-top: 12px; margin-bottom: 0;">
-                Sample clarity scores shown for illustration only. Complete the 16 questions to view
+                Sample clarity bars shown for illustration only. Complete the 16 questions to view
                 your own breakdown and printable report.
               </p>
             </div>
@@ -411,7 +402,7 @@
               <span id="diag-counter" style="font-size: 0.88rem; font-weight: 700; color: var(--muted);">Question 1 of 16</span>
             </div>
             <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="diag-progress" style="width: 6.25%"></div></div>
-            <h3 id="diag-question" style="font-size: 1.45rem;"></h3>
+            <h3 id="diag-question" style="font-size: 1.4rem;"></h3>
             <div class="likert-grid" role="radiogroup" aria-labelledby="diag-question">
               <button type="button" class="likert-btn" data-val="1"><span>1</span><span>Strongly Disagree</span></button>
               <button type="button" class="likert-btn" data-val="2"><span>2</span><span>Disagree</span></button>
@@ -431,7 +422,7 @@
                 <p class="eyebrow">Your Cognitive Debt Snapshot</p>
                 <h3 id="res-tier"></h3>
                 <p id="res-desc" class="muted"></p>
-                <p class="muted" style="font-size: 0.86rem;">Note: One respondent’s perspective suggests where to investigate with your leadership team.</p>
+                <p class="muted" style="font-size: 0.86rem;">One respondent’s perspective suggests where to investigate first with your leadership team.</p>
               </div>
               <div class="score-pill">
                 <span style="font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em;">Cognitive Debt Index</span>
@@ -459,15 +450,15 @@
       </div>
     </section>
 
-    <!-- 10. Author & On-Demand Executive Film -->
-    <section class="section section-white" id="about-jim">
+    <!-- 8. Author & On-Demand Executive Film -->
+    <section class="section section-paper" id="about-jim">
       <div class="container">
         <div class="author-grid">
           <img
             src="https://cdn.prod.website-files.com/6921df4ae88b856846c404b4/6adfba20ba827ec87960d1d2_Jim%20Koetting%20Photo%202%20.jpg"
             alt="Jim Koetting, creator of the Cognitive Debt framework"
-            width="280"
-            height="350"
+            width="260"
+            height="325"
             class="author-photo"
             loading="lazy"
           />
@@ -480,8 +471,9 @@
             </blockquote>
             <p class="muted">
               Jim Koetting is a keynote speaker, author, and leadership strategist based in Kansas
-              City, Missouri. His work examines how attention, relational trust, and shared context
-              determine whether capable people can execute without friction.
+              City, Missouri. Unlike individual or clinical uses of the phrase, Jim’s organizational
+              framework focuses on the coordination debt that accumulates <em>between</em> people
+              across decisions, handoffs, memory, and trust.
             </p>
             <div class="cta-row">
               <a href="#film" class="btn btn-teal">Watch the Executive Briefing</a>
@@ -494,22 +486,21 @@
         <div class="video-box" id="film">
           <button type="button" class="video-trigger" id="play-film-btn" aria-label="Play What Is Cognitive Debt executive film (23 minutes 54 seconds)">
             <span class="eyebrow eyebrow-gold" style="margin: 0;">Executive Film · 23:54 · Captions available</span>
-            <span style="font-family: var(--font-serif); font-size: clamp(1.4rem, 2.8vw, 2rem);">What Is Cognitive Debt?</span>
+            <span style="font-family: var(--font-serif); font-size: clamp(1.35rem, 2.6vw, 2rem);">What Is Cognitive Debt?</span>
             <span class="play-pill">▶ Play Executive Briefing (23:54)</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Executive Briefing Form -->
-    <section class="section section-paper" id="briefing">
+    <!-- Briefing Form -->
+    <section class="section section-white" id="briefing">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">08 · Executive Briefing</p>
           <h2>Request a Briefing</h2>
-          <p class="lead">Bringing the Cognitive Debt framework to your leadership team or conference? Share a few details below.</p>
+          <p class="lead">Share a recurring problem you’d like to understand across your leadership team or event.</p>
         </div>
-
         <div class="form-card">
           <form id="briefing-form" novalidate>
             <div class="hp-field" aria-hidden="true">
@@ -524,10 +515,7 @@
               <div class="field"><label for="b-org">Organization *</label><input type="text" id="b-org" name="company" autocomplete="organization" required /></div>
               <div class="field"><label for="b-email">Work email *</label><input type="email" id="b-email" name="email" autocomplete="email" required /></div>
             </div>
-            <div class="field">
-              <label for="b-notes">What keeps happening at your company? *</label>
-              <textarea id="b-notes" name="notes" rows="4" required></textarea>
-            </div>
+            <div class="field"><label for="b-notes">What keeps happening at your company? *</label><textarea id="b-notes" name="notes" rows="4" required></textarea></div>
             <div class="form-err" id="b-err" role="alert" hidden></div>
             <div class="cta-row">
               <button type="submit" class="btn btn-teal">Request a Briefing</button>
@@ -538,46 +526,32 @@
       </div>
     </section>
 
-    <!-- 11. Expanded Organizational Definition & FAQ -->
-    <section class="section section-white" id="faq">
+    <!-- FAQ -->
+    <section class="section section-paper" id="faq">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">09 · Frequently Asked Questions</p>
-          <h2>Understanding Cognitive Debt</h2>
-          <p class="muted">
-            <strong>Organizational Cognitive Debt</strong> is the accumulated gap between what an
-            organization and its people know and what they can reliably retrieve, trust, interpret,
-            and act upon when the moment requires it.
-          </p>
+          <h2>Organizational Cognitive Debt</h2>
         </div>
         <div class="faq-grid">
           <article class="faq-card">
-            <h3>What is Cognitive Debt?</h3>
-            <p class="muted">Cognitive Debt is an organizational coordination liability—not a clinical or medical diagnosis. It accumulates when unresolved ambiguity forces teams to repeatedly reconstruct decisions, verify conflicting reports, and chase ownership.</p>
+            <h3>How is this different from individual cognitive load?</h3>
+            <p class="muted">Individual cognitive load happens inside one person’s working memory. Organizational Cognitive Debt is a shared coordination liability between people—when unclear decisions, missing context, and unspoken risks force entire teams to solve the same problem repeatedly.</p>
           </article>
           <article class="faq-card">
-            <h3>How is Cognitive Debt different from burnout?</h3>
-            <p class="muted">Burnout is an individual stress response; Cognitive Debt is a system condition between people. High Cognitive Debt creates the chronic rework and meeting overload that drives burnout.</p>
-          </article>
-          <article class="faq-card">
-            <h3>How does AI affect Cognitive Debt?</h3>
-            <p class="muted">AI amplifies whatever clarity or confusion already exists. Without shared definitions and clear decision ownership, AI increases the volume of conflicting drafts rather than improving delivery.</p>
-          </article>
-          <article class="faq-card">
-            <h3>How private is the 16-question assessment?</h3>
-            <p class="muted">The assessment runs completely in your browser with no email required. Your answers are never transmitted unless you choose to include them in a briefing request.</p>
+            <h3>Does the calculator predict cash savings?</h3>
+            <p class="muted">No. It translates avoidable repeat work into illustrative employment-cost and hour equivalents so leadership can see how much capacity is tied up—not a promise of headcount cuts or guaranteed returns.</p>
           </article>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer (Books & Related Sites) -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
         <a href="#top" class="brand">
-          <img src="/pick-mark.png" alt="Cognitive Debt logo" width="600" height="600" class="brand-pick-img" />
+          <img src="/pick-mark.png" alt="Cognitive Debt mark" width="600" height="600" class="brand-pick-img" />
           <span class="brand-wordmark">Cognitive Debt</span>
         </a>
         <p style="margin-top: 12px; font-size: 0.9rem; color: var(--light-muted);">An organizational framework by Jim Koetting · Kansas City, Missouri.</p>
@@ -587,7 +561,7 @@
         <ul>
           <li><a href="#what-is-cognitive-debt">What Is Cognitive Debt?</a></li>
           <li><a href="/insights/what-is-cognitive-debt">Foundational Essay</a></li>
-          <li><a href="#cost">Cost Illustration</a></li>
+          <li><a href="#cost">Capacity Calculator</a></li>
           <li><a href="#dimensions">8 Dimensions</a></li>
           <li><a href="#diagnostic">16-Question Assessment</a></li>
         </ul>
@@ -626,59 +600,85 @@
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && navEl.classList.contains('is-open')) close(true); });
     }
 
-    // 3. Signature Order Toggle (No auto-loop, equal space, resettable)
-    let orderFixed = false;
-    document.getElementById('order-toggle').addEventListener('click', (e) => {
-      orderFixed = !orderFixed;
-      document.getElementById('return-loop').style.display = orderFixed ? 'none' : '';
-      document.getElementById('return-label').style.display = orderFixed ? 'none' : '';
-      document.getElementById('forward-arrow').setAttribute('stroke-dasharray', orderFixed ? 'none' : '5 5');
-      document.getElementById('specs-check').style.display = orderFixed ? '' : 'none';
-      document.getElementById('ops-status').textContent = orderFixed ? 'Specs confirmed' : 'Specs missing';
-      document.getElementById('ops-note').textContent = orderFixed ? 'Verified' : 'Incomplete';
-      document.getElementById('prod-status').textContent = orderFixed ? 'Scheduled' : 'Waiting';
-      document.getElementById('prod-slot-label').textContent = orderFixed ? 'Scheduled' : 'Idle slot';
-      document.getElementById('prod-box').setAttribute('stroke-dasharray', orderFixed ? 'none' : '4 4');
-      document.getElementById('prod-icon-wait').style.display = orderFixed ? 'none' : '';
-      document.getElementById('prod-icon-ok').style.display = orderFixed ? '' : 'none';
-      const cap = orderFixed
-        ? 'Sales confirms the specifications before releasing the signed order. Operations schedules production without sending it back.'
-        : 'The customer signed. Operations still needs the specifications. Who calls the customer back?';
-      document.getElementById('order-caption').textContent = cap;
-      document.getElementById('order-svg-title').textContent = cap;
-      e.currentTarget.setAttribute('aria-pressed', String(orderFixed));
-      e.currentTarget.textContent = orderFixed ? 'Show the original handoff' : 'Agree on what “ready” means →';
+    // Concrete Sales & Ops Handoff Toggle
+    let handoffFixed = false;
+    document.getElementById('handoff-toggle').addEventListener('click', (e) => {
+      handoffFixed = !handoffFixed;
+      document.getElementById('handoff-heading').textContent = handoffFixed ? 'Recovered handoff: Shared definition of “ready”' : 'Current handoff: Two meanings of “ready”';
+      document.getElementById('hd-sales').textContent = handoffFixed ? 'Customer signs and Sales confirms required specifications before release.' : 'Customer signs. Order released immediately as “ready.”';
+      document.getElementById('hd-ops').textContent = handoffFixed ? 'Complete specifications arrive on the first pass—zero return loop.' : 'Specifications missing. Order held and sent back to Sales for clarification.';
+      document.getElementById('hd-prod').textContent = handoffFixed ? 'Build slot scheduled immediately; team spends time serving customers.' : 'Waiting on confirmation; build slot reassigned while teams follow up.';
+      e.currentTarget.setAttribute('aria-pressed', String(handoffFixed));
+      e.currentTarget.textContent = handoffFixed ? 'Show the original handoff' : 'See the recovered handoff →';
     });
 
-    // 6. Cost Calculator (Strict integer headcount, non-negative, finite validation)
-    const pIn = document.getElementById('calc-people'), sIn = document.getElementById('calc-salary'), rIn = document.getElementById('calc-share');
-    const cErr = document.getElementById('calc-error'), cAmt = document.getElementById('calc-amount'), cBar = document.getElementById('calc-bar'), cBarTxt = document.getElementById('calc-bar-text'), cPct = document.getElementById('calc-pct-label');
+    // Expanded Cost & Recovery Calculator (Unrounded math, strict validation)
+    const pIn = document.getElementById('calc-people');
+    const sIn = document.getElementById('calc-salary');
+    const shIn = document.getElementById('calc-share');
+    const recIn = document.getElementById('calc-recover');
+    const cErr = document.getElementById('calc-error');
 
-    function updateCalc() {
-      const share = Number(rIn.value);
-      cPct.textContent = share + '%';
+    const fmtUSD = (v) => Math.round(v).toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+    const fmtNum = (v) => Math.round(v).toLocaleString('en-US');
+
+    function updateCalculator() {
+      const sharePct = Math.min(100, Math.max(0, Number(shIn.value) || 0));
+      const recPct = Math.min(100, Math.max(0, Number(recIn.value) || 0));
+      document.getElementById('calc-share-lbl').textContent = `${sharePct}%`;
+      document.getElementById('calc-recover-lbl').textContent = `${recPct}%`;
+      document.getElementById('out-rec-pct').textContent = `${recPct}%`;
+
       const rawP = pIn.value.trim(), rawS = sIn.value.trim();
       const people = Number(rawP), salary = Number(rawS);
 
       if (!rawP || !Number.isFinite(people) || people < 1 || !Number.isInteger(people)) {
         cErr.textContent = 'Enter a whole number of at least 1 person affected.';
-        cErr.hidden = false; cAmt.textContent = 'Check your inputs'; cBar.setAttribute('width', '0'); cBarTxt.textContent = '—'; return;
+        cErr.hidden = false;
+        ['out-annual', 'out-monthly', 'out-fte', 'out-hours', 'out-rec-dollars', 'out-rec-hours'].forEach((id) => { document.getElementById(id).textContent = '—'; });
+        document.getElementById('bar-tied').setAttribute('width', '0');
+        document.getElementById('bar-rec').setAttribute('width', '0');
+        return;
       }
       if (!rawS || !Number.isFinite(salary) || salary < 0) {
-        cErr.textContent = 'Enter a non-negative annual cost per person.';
-        cErr.hidden = false; cAmt.textContent = 'Check your inputs'; cBar.setAttribute('width', '0'); cBarTxt.textContent = '—'; return;
+        cErr.textContent = 'Enter a non-negative annual employment cost per person.';
+        cErr.hidden = false;
+        ['out-annual', 'out-monthly', 'out-fte', 'out-hours', 'out-rec-dollars', 'out-rec-hours'].forEach((id) => { document.getElementById(id).textContent = '—'; });
+        document.getElementById('bar-tied').setAttribute('width', '0');
+        document.getElementById('bar-rec').setAttribute('width', '0');
+        return;
       }
-      cErr.hidden = true;
-      const total = Math.round(people * salary * (share / 100));
-      const formatted = total.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
-      cAmt.textContent = formatted;
-      cBar.setAttribute('width', String(share * 4));
-      cBarTxt.textContent = `${share}% (${formatted}) tied up in avoidable work`;
-    }
-    [pIn, sIn, rIn].forEach((i) => i.addEventListener('input', updateCalc));
-    updateCalc();
 
-    // 7 & 9. Eight Dimensions + Shared 24-unit (1.75 rounded stroke) SVG Icons
+      cErr.hidden = true;
+      const share = sharePct / 100;
+      const rec = recPct / 100;
+
+      const annualCost = people * salary * share;
+      const monthlyCost = annualCost / 12;
+      const fte = people * share;
+      const annualHours = fte * 2080;
+      const recDollars = annualCost * rec;
+      const recHours = annualHours * rec;
+
+      document.getElementById('out-annual').textContent = fmtUSD(annualCost);
+      document.getElementById('out-monthly').textContent = fmtUSD(monthlyCost);
+      const fteStr = Number.isInteger(fte) ? fte.toLocaleString('en-US') : fte.toFixed(1);
+      document.getElementById('out-fte').textContent = `${fteStr} ${fte === 1 ? 'person' : 'people'}`;
+      document.getElementById('out-hours').textContent = `${fmtNum(annualHours)} hours`;
+      document.getElementById('out-share-pct').textContent = `${sharePct}% of payroll`;
+      document.getElementById('out-rec-dollars').textContent = fmtUSD(recDollars);
+      document.getElementById('out-rec-hours').textContent = `${fmtNum(recHours)} hours`;
+
+      const tiedWidth = share * 400;
+      const recWidth = tiedWidth * rec;
+      document.getElementById('bar-tied').setAttribute('width', String(tiedWidth));
+      document.getElementById('bar-rec').setAttribute('width', String(recWidth));
+    }
+
+    [pIn, sIn, shIn, recIn].forEach((el) => el.addEventListener('input', updateCalculator));
+    updateCalculator();
+
+    // 8 Dimensions + Shared 24-unit SVG Icons + 16-Question Assessment
     const DIMS = [
       { id: 'decision', name: 'Decision clarity', desc: 'Whether decisions are explicit, communicated, and stay settled without silent rework.', sample: 72, tip: 'Log what was decided, who owns it, and what would trigger a revisit.', icon: '<path d="M5 12h6l5-6M11 12l5 6M15 6h4v4M15 17l2 2 4-4"/>' },
       { id: 'ownership', name: 'Ownership clarity', desc: 'Whether accountability for outcomes is unmistakable across handoffs.', sample: 48, tip: 'Assign a single named owner—never a committee—for each active initiative.', icon: '<circle cx="8" cy="7" r="3"/><path d="M4 20v-2a4 4 0 0 1 8 0v2M16 4v16M16 5h5l-1.5 3L21 11h-5"/>' },
@@ -691,17 +691,12 @@
     ];
 
     const iconSvg = (d, cls) => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d.icon}</svg>`;
-
-    document.getElementById('framework-dims-grid').innerHTML = DIMS.map((d) => `
-      <article class="dim-card">${iconSvg(d, 'dim-icon')}<h3>${d.name}</h3><p>${d.desc}</p></article>
-    `).join('');
-
+    document.getElementById('framework-dims-grid').innerHTML = DIMS.map((d) => `<article class="dim-card">${iconSvg(d, 'dim-icon')}<h3>${d.name}</h3><p>${d.desc}</p></article>`).join('');
     document.getElementById('sample-bars').innerHTML = DIMS.map((d) => {
       const c = d.sample < 45 ? 'bar-fill-low' : d.sample < 65 ? 'bar-fill-mid' : '';
       return `<div class="sample-row">${iconSvg(d, '')}<span>${d.name}</span><strong>${d.sample}%</strong><div class="bar-track"><div class="bar-fill ${c}" style="width:${d.sample}%"></div></div></div>`;
     }).join('');
 
-    // 16-Question Diagnostic (preserved scoring & 8 dimensions)
     const QS = [
       { dim: 'decision', text: 'When our leadership team makes a decision, everyone leaves with the same understanding of what was decided.' },
       { dim: 'decision', text: 'Once an important decision is made, it rarely gets quietly relitigated or reversed weeks later.' },
@@ -732,8 +727,7 @@
       document.getElementById('diag-progress').style.width = `${((qi + 1) / 16) * 100}%`;
       document.getElementById('diag-question').textContent = q.text;
       lBtns.forEach((b) => { const s = Number(b.dataset.val) === ans[qi]; b.classList.toggle('is-selected', s); b.setAttribute('aria-checked', String(s)); });
-      dPrev.disabled = qi === 0;
-      dNext.disabled = ans[qi] === null;
+      dPrev.disabled = qi === 0; dNext.disabled = ans[qi] === null;
       dNext.textContent = qi === 15 ? 'View My Report →' : 'Next →';
     }
 
@@ -767,12 +761,10 @@
     document.getElementById('diag-print').addEventListener('click', () => window.print());
     document.getElementById('diag-retake').addEventListener('click', () => { ans.fill(null); qi = 0; dRes.hidden = true; dQuiz.hidden = false; renderQ(); });
 
-    // On-demand Executive Film
     document.getElementById('play-film-btn').addEventListener('click', () => {
       document.getElementById('film').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/L5aLVAlBIjk?rel=0&autoplay=1&cc_load_policy=1" title="What Is Cognitive Debt? — Jim Koetting" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="video-iframe"></iframe>';
     });
 
-    // Briefing Form Validation (Staging — no live lead sent)
     document.getElementById('briefing-form').addEventListener('submit', (e) => {
       e.preventDefault();
       const f = e.currentTarget, err = document.getElementById('b-err');
@@ -782,7 +774,7 @@
         err.textContent = 'Please complete all required fields marked with *.';
         err.hidden = false; return;
       }
-      err.textContent = 'Staging preview: validation passed (no live lead was sent). In production, this submits directly to CEOM.';
+      err.textContent = 'Staging preview: validation passed (no live lead was sent).';
       err.hidden = false;
     });
   </script>
