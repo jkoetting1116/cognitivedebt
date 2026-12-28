@@ -31,7 +31,7 @@
       { "@type": "WebSite", "@id": "https://cognitivedebt.io/#website", "name": "Cognitive Debt", "url": "https://cognitivedebt.io/" },
       { "@type": "Person", "@id": "https://www.jimkoetting.com/#person", "name": "Jim Koetting", "url": "https://www.jimkoetting.com", "sameAs": ["https://ceompublishing.com", "https://www.ceomconsulting.com/", "https://read.jimkoetting.com/", "https://www.linkedin.com/in/jimkoetting/", "https://www.youtube.com/@CEOMConsulting"] },
       { "@type": "DefinedTerm", "name": "Cognitive Debt", "description": "The accumulated gap between what an organization and its people know and what they can reliably retrieve, trust, interpret, and act upon when the moment requires it.", "url": "https://cognitivedebt.io/insights/what-is-cognitive-debt", "inDefinedTermSet": "https://cognitivedebt.io/#website" },
-      { "@type": "VideoObject", "name": "What Is Cognitive Debt?", "description": "Executive briefing by Jim Koetting explaining how organizational Cognitive Debt compounds across decisions, ownership, memory, and trust.", "duration": "PT23M54S", "embedUrl": "https://www.youtube-nocookie.com/embed/L5aLVAlBIjk", "contentUrl": "https://www.youtube.com/watch?v=L5aLVAlBIjk", "thumbnailUrl": "https://cognitivedebt.io/signature-lost-capacity.jpg", "uploadDate": "2026-01-01" }
+      { "@type": "VideoObject", "name": "What Is Cognitive Debt?", "description": "Executive briefing by Jim Koetting explaining how organizational Cognitive Debt compounds across decisions, ownership, memory, and trust.", "duration": "PT23M54S", "embedUrl": "https://www.youtube-nocookie.com/embed/L5aLVAlBIjk", "contentUrl": "https://www.youtube.com/watch?v=L5aLVAlBIjk", "thumbnailUrl": "https://cognitivedebt.io/signature-lost-capacity.jpg", "uploadDate": "2026-01-15T00:00:00-06:00" }
     ]
   }
   </script>
@@ -72,10 +72,13 @@
       <div class="container split-grid">
         <div>
           <p class="eyebrow eyebrow-gold">An organizational framework by Jim Koetting</p>
-          <h1>How much of your organization’s intelligence is being consumed by the organization itself?</h1>
+          <h1>Cognitive Debt: How Much of Your Organization’s Intelligence Is Consumed by Internal Friction?</h1>
           <p class="lead lead-light">
-            Cognitive Debt is the accumulated gap between what an organization and its people know and
-            what they can reliably retrieve, trust, interpret, and act upon when the moment requires it.
+            <strong>Organizational Cognitive Debt</strong> is the accumulated gap between what a
+            company and its people know and what they can reliably retrieve, trust, interpret, and
+            act upon when a decision or handoff requires it. Unlike individual cognitive load or
+            clinical burnout, it is a shared coordination liability that compounds across decisions,
+            ownership, memory, and trust.
           </p>
           <div class="cta-row">
             <a href="#cost" class="btn btn-gold">Estimate the cost ↓</a>
@@ -522,7 +525,12 @@
         <div class="section-header">
           <p class="eyebrow">08 · Executive Briefing</p>
           <h2>Request a Briefing</h2>
-          <p class="lead">Share a recurring problem you’d like to understand across your leadership team or event.</p>
+          <p class="lead">
+            Tell us one recurring coordination bottleneck in your organization or upcoming
+            leadership event. We’ll follow up to schedule a 30-minute Executive Briefing—covering
+            your 8-dimension diagnostic snapshot, where repeat work is compounding, and practical
+            next steps.
+          </p>
         </div>
         <div class="form-card">
           <form id="briefing-form" novalidate>
@@ -702,8 +710,56 @@
       document.getElementById('bar-rec').setAttribute('width', String(recWidth));
     }
 
-    [pIn, sIn, shIn, recIn].forEach((el) => el.addEventListener('input', updateCalculator));
+    [pIn, sIn, shIn, recIn].forEach((el) => el.addEventListener('input', () => {
+      updateCalculator();
+      if (!window.__cdCalcTracked) { window.__cdCalcTracked = true; trackEvent('calculator_interaction'); }
+    }));
     updateCalculator();
+
+    // GA4 Privacy-Safe Event Helper (activates once GA4_MEASUREMENT_ID is set; never sends PII or inputs)
+    const GA4_MEASUREMENT_ID = '';
+    if (GA4_MEASUREMENT_ID) {
+      const gs = document.createElement('script');
+      gs.async = true;
+      gs.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_MEASUREMENT_ID)}`;
+      document.head.appendChild(gs);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', GA4_MEASUREMENT_ID, { anonymize_ip: true });
+    }
+    function trackEvent(name) {
+      if (typeof window.gtag === 'function') window.gtag('event', name);
+    }
+
+    // Attribution capture (UTMs + ad click IDs -> Zoho CRM Leads)
+    const ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'li_fat_id', 'msclkid'];
+    const qParams = new URLSearchParams(window.location.search);
+    const attrNow = {};
+    let hasCampaign = false;
+    ATTR_KEYS.forEach((k) => { const v = qParams.get(k); if (v && v.trim()) { attrNow[k] = v.trim(); hasCampaign = true; } });
+    const extRef = (document.referrer && !document.referrer.startsWith(window.location.origin)) ? document.referrer : '';
+    const snap = { ...attrNow, landing_page: window.location.origin + window.location.pathname, referrer: extRef };
+    try {
+      if (!localStorage.getItem('cd_first_touch')) localStorage.setItem('cd_first_touch', JSON.stringify(snap));
+      if (hasCampaign || !sessionStorage.getItem('cd_last_touch')) sessionStorage.setItem('cd_last_touch', JSON.stringify(snap));
+    } catch (_) {}
+
+    function resolveLeadSource(a) {
+      const src = (a.utm_source || '').toLowerCase();
+      const med = (a.utm_medium || '').toLowerCase();
+      const ref = (a.referrer || '').toLowerCase();
+      if (a.gclid || (src.includes('google') && /(cpc|ppc|paid)/.test(med))) return 'Google Ads';
+      if (a.fbclid || (/(meta|facebook|instagram|fb|ig)/.test(src) && /(cpc|paid)/.test(med))) return 'Meta Ads';
+      if (a.li_fat_id || (src.includes('linkedin') && /(cpc|paid)/.test(med))) return 'LinkedIn Ads';
+      if (src.includes('linkedin') || ref.includes('linkedin.com')) return 'LinkedIn Organic';
+      if (a.msclkid || (/(bing|microsoft)/.test(src) && /(cpc|paid)/.test(med))) return 'Microsoft Ads';
+      if (med.includes('email') || src.includes('newsletter') || src.includes('substack')) return 'Email / Newsletter';
+      if (ref.includes('jimkoetting.com')) return 'Referral — jimkoetting.com';
+      if (/(google\.|bing\.|duckduckgo\.|perplexity\.|chatgpt\.|claude\.)/.test(ref)) return 'Organic / AI Search';
+      if (ref) return 'Website Referral';
+      return 'cognitivedebt.io — Direct';
+    }
 
     // 8 Dimensions + Shared 24-unit SVG Icons + 16-Question Assessment
     const DIMS = [
@@ -779,9 +835,10 @@
         document.getElementById('b-notes').value = `Cognitive Debt Index: ${overall}/100 (${tier})\nTop 3 areas to investigate: ${hot.map((h) => `${h.name} (${h.debt}% debt)`).join(', ')}.`;
       };
       dQuiz.hidden = true; dRes.hidden = false;
+      trackEvent('diagnostic_complete');
     }
 
-    document.getElementById('diag-start-btn').addEventListener('click', () => { dStart.hidden = true; dQuiz.hidden = false; renderQ(); });
+    document.getElementById('diag-start-btn').addEventListener('click', () => { dStart.hidden = true; dQuiz.hidden = false; renderQ(); trackEvent('diagnostic_start'); });
     lBtns.forEach((b) => b.addEventListener('click', () => { ans[qi] = Number(b.dataset.val); renderQ(); setTimeout(() => { if (qi < 15) { qi++; renderQ(); } else showRes(); }, 160); }));
     dPrev.addEventListener('click', () => { if (qi > 0) { qi--; renderQ(); } });
     dNext.addEventListener('click', () => { if (ans[qi] !== null) { if (qi < 15) { qi++; renderQ(); } else showRes(); } });
@@ -789,14 +846,19 @@
     document.getElementById('diag-retake').addEventListener('click', () => { ans.fill(null); qi = 0; dRes.hidden = true; dQuiz.hidden = false; renderQ(); });
 
     document.getElementById('play-film-btn').addEventListener('click', () => {
+      trackEvent('video_play');
       document.getElementById('film').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/L5aLVAlBIjk?rel=0&autoplay=1&cc_load_policy=1" title="What Is Cognitive Debt? — Jim Koetting" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="video-iframe"></iframe>';
     });
 
-    document.getElementById('briefing-form').addEventListener('submit', (e) => {
+    // AWS Lambda -> Zoho Flow proxy URL (populated once cognitivedebt-zoho-proxy Lambda is connected)
+    const BRIEFING_LAMBDA_ENDPOINT = '';
+
+    document.getElementById('briefing-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const f = e.currentTarget;
       const err = document.getElementById('b-err');
       const status = document.getElementById('b-status');
+      const submitBtn = f.querySelector('button[type="submit"]');
       err.hidden = true;
       err.textContent = '';
       status.hidden = true;
@@ -807,18 +869,74 @@
         err.hidden = false;
         return;
       }
-      const subj = encodeURIComponent(`Cognitive Debt Briefing Request — ${f.company.value.trim()}`);
-      const body = encodeURIComponent(`Name: ${f.first_name.value.trim()} ${f.last_name.value.trim()}\nOrganization: ${f.company.value.trim()}\nEmail: ${f.email.value.trim()}\n\nDetails:\n${f.notes.value.trim()}`);
-      const link = document.createElement('a');
-      link.href = `mailto:me@jimkoetting.com?subject=${subj}&body=${body}`;
-      link.className = 'text-link';
-      link.textContent = 'send via your email app';
-      status.append(
-        document.createTextNode('Direct form delivery is being connected. Your entries are saved—'),
-        link,
-        document.createTextNode(' or email me@jimkoetting.com directly.')
-      );
-      status.hidden = false;
+
+      let firstTouch = {}, lastTouch = {};
+      try {
+        firstTouch = JSON.parse(localStorage.getItem('cd_first_touch') || '{}');
+        lastTouch = JSON.parse(sessionStorage.getItem('cd_last_touch') || '{}');
+      } catch (_) {}
+      const merged = { ...firstTouch, ...lastTouch };
+
+      const payload = {
+        First_Name: f.first_name.value.trim(),
+        Last_Name: f.last_name.value.trim(),
+        Company: f.company.value.trim(),
+        Email: f.email.value.trim(),
+        Briefing_Notes: f.notes.value.trim(),
+        Lead_Source: resolveLeadSource(merged),
+        UTM_Source: merged.utm_source || '',
+        UTM_Medium: merged.utm_medium || '',
+        UTM_Campaign: merged.utm_campaign || '',
+        UTM_Term: merged.utm_term || '',
+        UTM_Content: merged.utm_content || '',
+        GCLID: merged.gclid || '',
+        FBCLID: merged.fbclid || '',
+        LI_FAT_ID: merged.li_fat_id || '',
+        MSCLKID: merged.msclkid || '',
+        Landing_Page: merged.landing_page || (window.location.origin + window.location.pathname),
+        Referrer: merged.referrer || '',
+        First_Touch_Source: firstTouch.utm_source || '',
+        First_Touch_Campaign: firstTouch.utm_campaign || '',
+        Submitted_At: new Date().toISOString(),
+        hp_web: ''
+      };
+
+      const showMailtoFallback = (prefixText) => {
+        const subj = encodeURIComponent(`Cognitive Debt 30-Minute Executive Briefing — ${payload.Company}`);
+        const body = encodeURIComponent(`Name: ${payload.First_Name} ${payload.Last_Name}\nOrganization: ${payload.Company}\nEmail: ${payload.Email}\n\nDetails:\n${payload.Briefing_Notes}`);
+        const link = document.createElement('a');
+        link.href = `mailto:me@jimkoetting.com?subject=${subj}&body=${body}`;
+        link.className = 'text-link';
+        link.textContent = 'send via your email app';
+        status.append(document.createTextNode(prefixText), link, document.createTextNode(' or email me@jimkoetting.com directly.'));
+        status.hidden = false;
+      };
+
+      if (!BRIEFING_LAMBDA_ENDPOINT) {
+        showMailtoFallback('Direct CRM delivery is awaiting Zoho webhook connection. Your entries are saved—');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+      try {
+        const res = await fetch(BRIEFING_LAMBDA_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('Request failed');
+        trackEvent('briefing_submit_success');
+        f.reset();
+        status.textContent = 'Thank you. Your 30-minute Executive Briefing request has been received.';
+        status.hidden = false;
+      } catch (_) {
+        trackEvent('briefing_submit_error');
+        showMailtoFallback('We could not send your request right now. Your entries are still here—');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Request a Briefing';
+      }
     });
   </script>
 </body>

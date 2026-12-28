@@ -6,7 +6,7 @@
 - [Cognitive Debt Framework & 16-Question Diagnostic](https://cognitivedebt.io/)
 - [What Is Cognitive Debt? (Foundational Essay)](https://cognitivedebt.io/insights/what-is-cognitive-debt)
 - [The 8 Dimensions of Cognitive Debt](https://cognitivedebt.io/#dimensions)
-- [2-Minute 16-Question Cognitive Debt Diagnostic](https://cognitivedebt.io/#diagnostic)
+- [16-Question Cognitive Debt Diagnostic (About 3 Minutes)](https://cognitivedebt.io/#diagnostic)
 - [Film: What Is Cognitive Debt? (23:54)](https://www.youtube.com/watch?v=L5aLVAlBIjk)
 - [Request an Executive Briefing](https://cognitivedebt.io/#briefing)
 - [Privacy Policy](https://cognitivedebt.io/privacy.html)
