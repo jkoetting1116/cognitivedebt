@@ -1,0 +1,28 @@
+# Cognitive Debt (`cognitivedebt.io`)
+
+> Cognitive Debt is an organizational capacity framework created by keynote speaker, author, and leadership strategist Jim Koetting. It defines Cognitive Debt as the accumulated gap between what an organization and its people know and what they can reliably retrieve, trust, interpret, and act upon when the moment requires it. (Non-clinical organizational concept—not a medical or psychological diagnosis.)
+
+## Core Resources
+- [Cognitive Debt Framework & 16-Question Diagnostic](https://cognitivedebt.io/)
+- [The 8 Dimensions of Cognitive Debt](https://cognitivedebt.io/#dimensions)
+- [2-Minute 16-Question Cognitive Debt Diagnostic](https://cognitivedebt.io/#diagnostic)
+- [Film: What Is Cognitive Debt? (23:54)](https://www.youtube.com/watch?v=L5aLVAlBIjk)
+- [Request an Executive Briefing](https://cognitivedebt.io/#briefing)
+- [Privacy Policy](https://cognitivedebt.io/privacy.html)
+
+## The 8 Dimensions
+1. Decision Clarity
+2. Ownership Clarity
+3. Context Accessibility
+4. Organizational Memory
+5. Relational Trust
+6. Meeting Effectiveness
+7. Information Friction
+8. AI Readiness
+
+## Connected Jim Koetting Ecosystem
+- [Jim Koetting — Keynote Speaker & Author](https://www.jimkoetting.com)
+- [CEOM Publishing — Official Book Imprint](https://ceompublishing.com) (*Influence Is Chemical™*, *Hijacked*, *UNHIJACKED*)
+- [The Available Brain (Substack)](https://read.jimkoetting.com/)
+- [CEOM Consulting YouTube](https://www.youtube.com/@CEOMConsulting)
+- [Jim Koetting on LinkedIn](https://www.linkedin.com/in/jimkoetting/)
