@@ -1,24 +1,26 @@
 /* ==========================================================================
-   Cognitive Debt (cognitivedebt.io) — Editorial Executive Styles
-   Deep Navy + Warm Ivory + Terracotta + Antique Gold
+   Cognitive Debt (cognitivedebt.io) — Boardroom Forest & Champagne Gold
+   Deep Forest Pine + Warm Parchment + Champagne Gold + Sage Clarity Accents
    ========================================================================== */
 
 :root {
-  --navy: #182032;
-  --navy-elevated: #212c42;
-  --ivory: #f8f6f1;
+  --navy: #122620;
+  --navy-elevated: #1a342c;
+  --ivory: #f9f7f2;
   --white: #ffffff;
-  --ink: #1b2230;
-  --muted: #525b6c;
-  --light-text: #f3f1ec;
-  --light-muted: #c2c8d4;
+  --ink: #16211d;
+  --muted: #505d58;
+  --light-text: #f6f3ec;
+  --light-muted: #c4cec9;
 
-  --accent: #d65a31;
-  --accent-hover: #be4c26;
-  --gold: #c9a45c;
-  --gold-dark: #8c6a27;
-  --border: #dfe2e8;
-  --border-dark: #2c3852;
+  --accent: #8c6b2a;
+  --accent-hover: #73561e;
+  --gold: #c8a45d;
+  --gold-dark: #8c6b2a;
+  --sage: #2e5e4e;
+  --debt-alert: #9e3b33;
+  --border: #e2dfd6;
+  --border-dark: #26453b;
 
   --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -85,8 +87,8 @@ p { margin: 0 0 16px; }
 .btn:hover { transform: translateY(-1px); }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
 .btn-sm { padding: 9px 18px; font-size: 0.88rem; }
-.btn-accent { background: var(--accent); color: var(--white); }
-.btn-accent:hover { background: var(--accent-hover); }
+.btn-accent { background: var(--gold); color: #122620; }
+.btn-accent:hover { background: #d6b46e; }
 .btn-navy { background: var(--navy); color: var(--white); }
 .btn-navy:hover { background: var(--navy-elevated); }
 .btn-outline { background: transparent; color: var(--ink); border-color: #c7cdd8; }
@@ -183,9 +185,9 @@ p { margin: 0 0 16px; }
 .sample-bar-row { margin-bottom: 12px; font-size: 0.86rem; font-weight: 700; }
 .sample-bar-row:last-child { margin-bottom: 0; }
 .bar-track { height: 10px; background: #e6e9ef; border-radius: 999px; overflow: hidden; margin-top: 6px; }
-.bar-fill { height: 100%; background: var(--navy); border-radius: 999px; transition: width 0.3s ease; }
+.bar-fill { height: 100%; background: var(--sage); border-radius: 999px; transition: width 0.3s ease; }
 .bar-fill-warn { background: var(--gold-dark); }
-.bar-fill-high { background: var(--accent); }
+.bar-fill-high { background: var(--debt-alert); }
 
 .diag-progress-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .diag-counter { font-size: 0.86rem; font-weight: 700; color: var(--muted); }
@@ -234,9 +236,9 @@ p { margin: 0 0 16px; }
 .result-bar-label { display: flex; justify-content: space-between; font-size: 0.88rem; }
 
 .hotspots-list { display: grid; gap: 14px; }
-.hotspot-card { background: var(--ivory); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; }
+.hotspot-card { background: var(--ivory); border: 1px solid var(--border); border-left: 4px solid var(--debt-alert); border-radius: var(--radius); padding: 16px 18px; }
 .hotspot-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-size: 0.94rem; }
-.hotspot-tag { font-size: 0.76rem; font-weight: 700; color: var(--accent); text-transform: uppercase; }
+.hotspot-tag { font-size: 0.76rem; font-weight: 700; color: var(--debt-alert); text-transform: uppercase; }
 .hotspot-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
 
 /* Film */
@@ -254,7 +256,7 @@ p { margin: 0 0 16px; }
 .video-play-badge {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   display: inline-flex; align-items: center; gap: 12px;
-  background: var(--accent); color: var(--white); font-weight: 700; font-size: 1rem;
+  background: var(--gold); color: #122620; font-weight: 700; font-size: 1rem;
   padding: 16px 28px; border-radius: 999px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
 }
 .video-iframe { width: 100%; height: 100%; border: 0; }
